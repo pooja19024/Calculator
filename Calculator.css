@@ -1,0 +1,30 @@
+#Calculator{
+  border:2px solid black;
+  border-radius: 5px;
+  width:150px;
+  background-color: whitesmoke;
+}
+
+.button{
+  height: 40px;
+  width: 40px;
+  margin: 3px;
+  background-color: black;
+  color:white;
+  font-weight:bolder;
+}
+
+.button-container{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#display{
+  margin: 10px;
+  width:125px;
+  height:25px;
+  background-color: black;
+  color:white;  
+ 
+}
